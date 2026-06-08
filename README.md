@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Artem 👋
 
-<!--
-**TilianT/TilianT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Developer based in Amsterdam 🇳🇱
 
-Here are some ideas to get you started:
+I build scalable web applications with a focus on architecture, performance, maintainability, and developer experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 💻 8+ years of professional frontend development experience
+- ⚡ Specialized in Vue.js, React, TypeScript, and modern frontend architecture
+- 🏗️ Passionate about clean code, scalable systems, and long-term maintainability
+- 🚀 Interested in performance optimization, CI/CD, and software design
+- 🎬 Outside of tech, I enjoy cinematography, filmmaking and painting
+
+## Core Technologies
+
+### Frontend
+- Vue 3
+- Pinia
+- Vitest, Jest
+- Nuxt
+- TypeScript
+- React
+- JavaScript (ES6+)
+- Vue Router
+- HTML5 / CSS3 / SCSS
+- Web Components
+- Unit Testing
+- Performance optimization
+
+## What I Care About
+- Writing maintainable code
+- Building reusable component systems
+- Performance and Core Web Vitals
+- Frontend architecture
+- User experience
+- Strong typing with TypeScript
+- Product thinking
+
+## Let's Connect
+- LinkedIn: https://www.linkedin.com/in/tilian/
+- Email: tilian.trofimov@gmail.com
+
+> Building software that stays maintainable when the project becomes larger than expected
