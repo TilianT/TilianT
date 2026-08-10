@@ -1,4 +1,4 @@
-# Hi My name is Atem Trofimov and I'm a Ukrainian Senior Frontend Developer based in Amsterdam 🇳🇱
+# Hi, I'm Artem Trofimov a Senior Frontend Developer based in Amsterdam 🇳🇱
 
 I build scalable web applications with a focus on architecture, performance, maintainability, and developer experience.
 
