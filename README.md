@@ -1,6 +1,4 @@
-# Hi, I'm Artem 👋
-
-Senior Frontend Developer based in Amsterdam 🇳🇱
+# Hi My name is Atem Trofimov and I'm a Ukrainian Senior Frontend Developer based in Amsterdam 🇳🇱
 
 I build scalable web applications with a focus on architecture, performance, maintainability, and developer experience.
 
@@ -35,10 +33,19 @@ I build scalable web applications with a focus on architecture, performance, mai
 - Frontend architecture
 - User experience
 - Strong typing with TypeScript
-- Product thinking
+- Product thinking  
+
+## Projects (not a full list)
+- https://govin.co
+- https://phoenix365.tech
+- https://bottledapp.com
+- https://uncx.network
+- https://sidusheroes.com
+- https://spaceswap.app
+- https://svroglauncher.com/docs
 
 ## Let's Connect
-- LinkedIn: https://www.linkedin.com/in/tilian/
+- LinkedIn: https://www.linkedin.com/in/tilian
 - Email: tilian.trofimov@gmail.com
 
 > Building software that stays maintainable when the project becomes larger than expected
