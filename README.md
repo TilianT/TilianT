@@ -5,7 +5,7 @@ I build scalable web applications with a focus on architecture, performance, mai
 ## About Me
 
 - 💻 8+ years of professional frontend development experience
-- ⚡ Specialized in Vue.js, React, TypeScript, and modern frontend architecture
+- ⚡ Specialized in Vue.js, Nuxt, React, TypeScript, and modern frontend architecture
 - 🏗️ Passionate about clean code, scalable systems, and long-term maintainability
 - 🚀 Interested in performance optimization, CI/CD, and software design
 - 🎬 Outside of tech, I enjoy cinematography, filmmaking and painting
