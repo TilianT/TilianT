@@ -1,5 +1,6 @@
-# Hi, I'm Artem Trofimov a Senior Frontend Developer based in Amsterdam 🇳🇱
+# Hi there
 
+My name is Artem Trofimov a Senior Frontend Developer based in Amsterdam 🇳🇱
 I build scalable web applications with a focus on architecture, performance, maintainability, and developer experience.
 
 ## About Me
@@ -35,7 +36,7 @@ I build scalable web applications with a focus on architecture, performance, mai
 - Strong typing with TypeScript
 - Product thinking  
 
-## Projects (not a full list)
+## Some of the projects
 - https://govin.co
 - https://phoenix365.tech
 - https://bottledapp.com
