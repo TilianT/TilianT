@@ -23,6 +23,7 @@ I was responsible for building products from scratch and taking existing systems
 Outside of software, I’m into cinematography, filmmaking, painting and arthouse cinema 🎬🎨
 
 ## Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=vue,nuxt,react,ts,js,html,css,sass,pinia,vite,vitest,jest,git,github,gitlab,docker)](https://skillicons.dev)
 
 ### Frontend
 
